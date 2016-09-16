@@ -1,0 +1,7 @@
+## OpenCV
+- OpenCV4Android: [Web](http://opencv.org/platforms/android.html) | [Download](http://opencv.org/downloads.html)
+- [NVIDIA Tegra Android Development Pack (TADP)](https://developer.nvidia.com/codeworks-android)
+
+### Tutorials
+- [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
+- [OpenCV4Android SDK](http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
