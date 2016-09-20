@@ -1,5 +1,5 @@
 ### Características
-- minSdkVersion: Android 4.4 (API 19)
+- minSdkVersion: Android 4.4 (API 19) -> 73,9% of devices
 - targetSdkVersion: Android 6.0 (API 24)
 - Internacionalización
 
