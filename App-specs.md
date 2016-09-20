@@ -9,3 +9,4 @@
 
 #### Opcionales 
 - [Butter Knife](https://github.com/JakeWharton/butterknife)
+- [Dagger 2](http://google.github.io/dagger/)
