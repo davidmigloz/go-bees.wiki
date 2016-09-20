@@ -5,3 +5,6 @@
 
 ### Librerías
 - OpenCV 3.1.0 (OpenCV4Android)
+
+#### Opcionales 
+- [Butter Knife](https://github.com/JakeWharton/butterknife)
