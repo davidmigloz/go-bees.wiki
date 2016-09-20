@@ -5,3 +5,7 @@
 ### Tutorials
 - [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
 - [OpenCV4Android SDK](http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
+
+## MVP
+- [Introduction to Model View Presenter on Android](https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android)
+- [Model View Presenter en Android](https://erikcaffrey.github.io/2015/11/03/mvp/)
