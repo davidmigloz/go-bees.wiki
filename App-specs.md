@@ -5,7 +5,7 @@
 - MVP (model-view-presenter)
 
 ### Librerías
-- OpenCV 3.1.0 (OpenCV4Android)
+- [OpenCV 3.1.0](http://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.1.0/OpenCV-3.1.0-android-sdk.zip/download) (OpenCV4Android)
 
 #### Opcionales 
 - [Butter Knife](https://github.com/JakeWharton/butterknife)
