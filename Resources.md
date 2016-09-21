@@ -1,6 +1,6 @@
 ## OpenCV
 - OpenCV4Android: [Web](http://opencv.org/platforms/android.html) | [Download](http://opencv.org/downloads.html)
-- [JavaDoc](http://docs.opencv.org/java/3.1.0/)
+- [JavaDoc](http://docs.opencv.org/java/3.1.0/) | [Reference Manual](http://docs.opencv.org/3.0-beta/opencv2refman.pdf) | [Tutorials](http://docs.opencv.org/3.0-beta/opencv_tutorials.pdf) | [User Guide](http://docs.opencv.org/3.0-beta/opencv_user.pdf)
 - [NVIDIA Tegra Android Development Pack (TADP)](https://developer.nvidia.com/codeworks-android)
 
 ### Tutorials
