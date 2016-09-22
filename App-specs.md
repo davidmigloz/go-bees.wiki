@@ -11,3 +11,4 @@
 - [Butter Knife](https://github.com/JakeWharton/butterknife) (field and method binding)
 - [Dagger 2](http://google.github.io/dagger/) (dependency injection)
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) (chart view / graph view)
+- [Realm](https://realm.io/) (database)
