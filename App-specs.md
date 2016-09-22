@@ -8,5 +8,6 @@
 - [OpenCV 3.1.0](http://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.1.0/OpenCV-3.1.0-android-sdk.zip/download) (OpenCV4Android)
 
 #### Opcionales 
-- [Butter Knife](https://github.com/JakeWharton/butterknife)
-- [Dagger 2](http://google.github.io/dagger/)
+- [Butter Knife](https://github.com/JakeWharton/butterknife) (field and method binding)
+- [Dagger 2](http://google.github.io/dagger/) (dependency injection)
+- [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) (chart view / graph view)
