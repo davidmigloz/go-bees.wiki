@@ -10,4 +10,7 @@ El primer paso que el algoritmo realiza es la extracción del fondo. Entendemos 
 
 En nuestro proyecto, la toma de imágenes se realiza mediante una cámara estática. Esto facilita en parte la detección del fondo, ya que se corresponderá con todos los píxeles estáticos. Sin embargo, como el entorno de trabajo es al aire libre, tenemos que lidiar también con cambios de iluminación, sombras, u otros objetos móviles que no son de nuestro interés (falsos positivos).
 
+
+[comment]: <> (References:)
+
 [1]: https://en.wikipedia.org/wiki/Background_subtraction
