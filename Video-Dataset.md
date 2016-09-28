@@ -15,7 +15,7 @@
 - [13:40](https://youtu.be/cuzYSFXSuQQ) (12'50" | 2160p@30fps): problemas con autofocus.
 - [14:13](https://youtu.be/vTz4pmFSMfY) (7" | 2160p@30fps): prueba enfoque fijo a infinito.
 - [14:14](https://youtu.be/8nz6U_xhy9U) (7" | 2160p@30fps): prueba enfoque con autofocus.
-- [14:15](https://youtu.be/lHuUCSCCcp4) (11'30" | 2160p@30fps): sombras de árboles moviéndose.
+- [14:15](https://youtu.be/lHuUCSCCcp4) (11'30" | 2160p@30fps): sombras de árboles moviéndose, enfoque infinito.
 - [17:45](https://youtu.be/YjGX4mC7pO4) (12'57" | 2160p@30fps): alta actividad / solapamiento.
 - [18:11](https://youtu.be/0yLVQQ-RJbk) (12'50" | 2160p@30fps): no sombras, actividad media.
 - [18:45](https://youtu.be/bJMrBf6YVgQ) (50" | 2160p@30fps): no sombras, actividad baja.
