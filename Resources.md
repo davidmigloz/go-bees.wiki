@@ -4,10 +4,14 @@
 - [NVIDIA Tegra Android Development Pack (TADP)](https://developer.nvidia.com/codeworks-android)
 
 ### Tutorials
-- [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
-- [OpenCV4Android SDK](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
+
+#### Official
 - [Introduction into Android Development](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/android_dev_intro.html)
-- [Async Initialization vs Static Initialization](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/dev_with_OCV_on_Android.html)
+- [OpenCV4Android SDK](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
+- [Android Development with OpenCV (Async Initialization vs Static Initialization)](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/dev_with_OCV_on_Android.html)
+
+#### Non-official
+- [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
 
 ## MVP
 - [Introduction to Model View Presenter on Android](https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android)
