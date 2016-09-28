@@ -12,3 +12,6 @@
 - [Dagger 2](http://google.github.io/dagger/) (dependency injection)
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) (chart view / graph view)
 - [Realm](https://realm.io/) (database)
+
+### Consideraciones
+- Utilizaremos `android.hardware.Camera` en vez de la nueva API `android.hardware.camera2` (API >=21) para garantizar la compatibilidad con KitKat.
