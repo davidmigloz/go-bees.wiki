@@ -6,6 +6,7 @@
 ### Tutorials
 - [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
 - [OpenCV4Android SDK](http://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
+- [Async Initialization vs Static Initialization](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/dev_with_OCV_on_Android.html)
 
 ## MVP
 - [Introduction to Model View Presenter on Android](https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android)
