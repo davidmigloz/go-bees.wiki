@@ -14,4 +14,4 @@
 - [Realm](https://realm.io/) (database)
 
 ### Consideraciones
-- Utilizaremos `android.hardware.Camera` en vez de la nueva API `android.hardware.camera2` (API >=21) para garantizar la compatibilidad con KitKat.
+- Utilizaremos la nueva API `android.hardware.Camera2` en dispositivos con API>=21 y `android.hardware.camera` en el resto para garantizar la compatibilidad. [+Info](http://stackoverflow.com/a/28066081/6305235)
