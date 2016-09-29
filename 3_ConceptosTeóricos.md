@@ -12,6 +12,9 @@ En nuestro proyecto, la toma de imágenes se realiza mediante una cámara estát
 
 OpenCV implementa tres algoritmos de background subtraction (BackgroundSubtractorMOG, BackgroundSubtractorMOG2 y BackgroundSubtractorGMG) [ [2] ].
 
+#### Simple subtraction
+Se trata del algoritmo más simple, simplemente resta los pixeles de un frame con el siguiente
+
 #### BackgroundSubtractorMOG
 
 
