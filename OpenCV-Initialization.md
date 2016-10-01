@@ -54,6 +54,14 @@ Default `BaseLoaderCallback` implementation treat application context as `Activi
 
 ### OpenCV Manager
 
+OpenCV Manager is an Android service targeted to manage OpenCV library binaries on end users devices. It allows sharing the OpenCV dynamic libraries between applications on the same device. The Manager provides the following benefits:
+
+- Less memory usage. All apps use the same binaries from service and do not keep native libs inside themselves.
+- Hardware specific optimizations for all supported platforms.
+- Trusted OpenCV library source. All packages with OpenCV are published on Google Play market.
+- Regular updates and bug fixes.
+
+
 #### Installation
 - From Google Play: [OpenCV Manager](https://play.google.com/store/apps/details?id=org.opencv.engine&hl=es)
 - From ADB: `adb install OpenCV-android-sdk/apk/OpenCV_3.1.0_Manager_3.10_<platform>.apk`
