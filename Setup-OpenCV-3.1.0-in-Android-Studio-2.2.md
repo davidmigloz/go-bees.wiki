@@ -60,7 +60,6 @@ public class Sample1Java extends Activity {
         super.onResume();
         OpenCVLoader.initAsync(OpenCVLoader.OPENCV_VERSION_3_1_0, this, mLoaderCallback);
     }
-
 }
 ```
 
