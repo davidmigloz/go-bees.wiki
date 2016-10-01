@@ -9,6 +9,7 @@
 - [Introduction into Android Development](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/android_dev_intro.html)
 - [OpenCV4Android SDK](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/O4A_SDK.html)
 - [Android Development with OpenCV (Async Initialization vs Static Initialization)](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/dev_with_OCV_on_Android.html)
+- [OpenCV for Tegra](http://docs.nvidia.com/gameworks/content/technologies/mobile/opencv_main.htm)
 
 #### Non-official
 - [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
