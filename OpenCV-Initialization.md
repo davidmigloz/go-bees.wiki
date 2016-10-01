@@ -66,6 +66,8 @@ OpenCV Manager is an Android service targeted to manage OpenCV library binaries 
 - From Google Play: [OpenCV Manager](https://play.google.com/store/apps/details?id=org.opencv.engine&hl=es)
 - From ADB: `adb install OpenCV-android-sdk/apk/OpenCV_3.1.0_Manager_3.10_<platform>.apk`
 
+#### Usage model
+![Usage model](http://docs.opencv.org/3.0-beta/_images/AndroidAppUsageModel.png)
 
 ## Static Initialization
 
