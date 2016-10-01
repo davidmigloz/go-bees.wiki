@@ -50,4 +50,3 @@ public class MainActivity extends AppCompatActivity {
 
 - [OpenCV in Android Studio](http://stackoverflow.com/questions/27406303/opencv-in-android-studio)
 - [Setup OpenCV SDK in Android Studio project](https://www.learn2crack.com/2016/03/setup-opencv-sdk-android-studio.html)
--
