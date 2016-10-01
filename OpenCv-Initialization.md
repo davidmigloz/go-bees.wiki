@@ -86,7 +86,7 @@ After that the OpenCV libraries will be copied to your application `jniLibs` fol
 
 The last step of enabling OpenCV in your application is Java initialization code before calling OpenCV API. It can be done, for example, in the static section of the Activity class:
 
-```
+```java
 static {
     if (!OpenCVLoader.initDebug()) {
         // Handle initialization error
@@ -96,7 +96,7 @@ static {
 
 If you application includes other OpenCV-dependent native libraries you should load them after OpenCV initialization:
 
-```
+```java
 static {
     if (!OpenCVLoader.initDebug()) {
         // Handle initialization error
