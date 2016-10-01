@@ -6,7 +6,7 @@ Using async initialization is a recommended way for application development. It 
 
 Code snippet implementing the async initialization:
 
-```
+```java
 public class Sample1Java extends Activity implements CvCameraViewListener2 {
 
     private BaseLoaderCallback mLoaderCallback = new BaseLoaderCallback(this) {
