@@ -25,7 +25,7 @@
 ## Testing OpenCV
 
 ```java
-public class Sample1Java extends Activity implements CvCameraViewListener2 {
+public class Sample1Java extends Activity {
 
     private BaseLoaderCallback mLoaderCallback = new BaseLoaderCallback(this) {
         @Override
@@ -61,7 +61,6 @@ public class Sample1Java extends Activity implements CvCameraViewListener2 {
         OpenCVLoader.initAsync(OpenCVLoader.OPENCV_VERSION_3_1_0, this, mLoaderCallback);
     }
 
-    ...
 }
 ```
 
