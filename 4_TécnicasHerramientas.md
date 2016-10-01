@@ -91,3 +91,11 @@ La documentación se irá desarrollando en la wiki y de cara a la entrega del pr
 - [LaTeX](https://www.latex-project.org/)
 
 LaTeX es un sistema de composición de textos que genera documentos con una alta calidad tipográfica. Es ampliamente utilizado para la generación de artículos y libros científicos, principalmente por su potencia a la hora de representar expresiones matemáticas. 
+
+## Librerías
+
+- [OpenCV](www.opencv.org)
+
+OpenCV es un paquete Open Source de visión artificial que contiene más de 2500 librerías de procesamiento de imagenes y visión artificial, escritas en C/C++ a bajo/medio nivel . Se distribuye gratuitamente bajo una licencia BSD desde hace más de una década. Posee una comunidad de más de 50.000 usuarios alrededor de todo el mundo y se ha descargado más de 8 millones de veces.
+
+Aunque OpenCV está escrito en C/C++ posee wrappers para varias plataformas, entre ellas Android, en donde da soporte a las principales arquitecturas de CPU. Desde hace unos años, también soporta CUDA para el desarrollo en GPU tanto en escritorio como en móvil, aunque en esta última el soporte es todavía reducido.
