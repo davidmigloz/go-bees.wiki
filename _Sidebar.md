@@ -6,3 +6,11 @@
 - [5_AspectosRelevantes](https://github.com/davidmigloz/go-bees/wiki/5_AspectosRelevantes)
 - [6_TrabajosRelacionados](https://github.com/davidmigloz/go-bees/wiki/6_TrabajosRelacionados)
 - [7_Conclusiones](https://github.com/davidmigloz/go-bees/wiki/7_Conclusiones)
+
+### Proyecto
+- [App specs](https://github.com/davidmigloz/go-bees/wiki/App-specs)
+- [Video Dataset](https://github.com/davidmigloz/go-bees/wiki/Video-Dataset)
+- [Resources](https://github.com/davidmigloz/go-bees/wiki/Resources)
+
+### Guías técnicas
+- [Setup OpenCV 3.1.0 in Android Studio 2.2](https://github.com/davidmigloz/go-bees/wiki/Setup-OpenCV-3.1.0-in-Android-Studio-2.2)
