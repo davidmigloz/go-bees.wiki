@@ -19,3 +19,4 @@
 ### Guías técnicas
 - [Setup OpenCV 3.1.0 in Android Studio 2.2](https://github.com/davidmigloz/go-bees/wiki/Setup-OpenCV-3.1.0-in-Android-Studio-2.2)
 - [OpenCV Initialization](https://github.com/davidmigloz/go-bees/wiki/OpenCV-Initialization)
+- [Accessing OpenCV functions](https://github.com/davidmigloz/go-bees/wiki/Accessing-OpenCV-functions)
