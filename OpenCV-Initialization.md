@@ -106,3 +106,8 @@ static {
     }
 }
 ```
+
+## References
+
+- [Android Development with OpenCV](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/android_binary_package/dev_with_OCV_on_Android.html)
+- [Android OpenCV Manager](http://docs.opencv.org/3.0-beta/platforms/android/service/doc/index.html)
