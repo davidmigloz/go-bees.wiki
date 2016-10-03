@@ -12,6 +12,7 @@
 - [Dagger 2](http://google.github.io/dagger/) (dependency injection)
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) (chart view / graph view)
 - [Realm](https://realm.io/) (database)
+- [Android Material Intro Screen](https://github.com/TangoAgency/material-intro-screen/) (intro screen)
 
 ### Consideraciones
 - Utilizaremos la nueva API `android.hardware.Camera2` en dispositivos con API>=21 y `android.hardware.camera` en el resto para garantizar la compatibilidad. [+Info](http://stackoverflow.com/a/28066081/6305235)
