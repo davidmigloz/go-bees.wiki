@@ -20,3 +20,4 @@
 - [Setup OpenCV 3.1.0 in Android Studio 2.2](https://github.com/davidmigloz/go-bees/wiki/Setup-OpenCV-3.1.0-in-Android-Studio-2.2)
 - [OpenCV Initialization](https://github.com/davidmigloz/go-bees/wiki/OpenCV-Initialization)
 - [Accessing OpenCV functions](https://github.com/davidmigloz/go-bees/wiki/Accessing-OpenCV-functions)
+- [Migrating from OpenCV 2.x to 3.x](https://github.com/davidmigloz/go-bees/wiki/Migrating-from-OpenCV-2.x-to-3.x)
