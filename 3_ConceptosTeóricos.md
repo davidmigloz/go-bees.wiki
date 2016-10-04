@@ -28,7 +28,7 @@ Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo
 
 `u_t = (1-\alpha )u_{t-1}+\alpha\ p_t`
 
-Donde  p_t es el nuevo valor del píxel, u_{t-1} es la media del fondo en el instante t-1, u_t es la nueva media del fondo y \alpha es el ratio de aprendizaje [ [2] ].
+Donde  p_t es el nuevo valor del píxel, u_{t-1} es la media del fondo en el instante t-1, u_t es la nueva media del fondo y \alpha es el ratio de aprendizaje (cómo de rápido olvida los frames anteriores) [ [2] ].
 
 OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por nosotros la fórmula anterior.
  
