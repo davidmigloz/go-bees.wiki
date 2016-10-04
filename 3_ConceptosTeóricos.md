@@ -15,9 +15,11 @@ Con OpenCV para Android podemos implementar varios algoritmos de extracción del
 > Para aumentar el rendimiento, la toma de imágenes se realiza en escala de grises, en vez de a color.
 
 #### Frame differencing
-Se trata del algoritmo más sencillo. Simplemente resta los píxeles de un frame con otro tomado como modelo del fondo. Este modelo se puede extraer de una imagen estática del fondo tomada en algún instante de tiempo que no haya objetos en movimiento, o simplemente, puede ser el frame anterior al que se está procesando.
+Se trata del algoritmo más sencillo. Simplemente resta los píxeles de un frame con otro tomado como modelo del fondo. Este modelo se puede extraer de una imagen estática del fondo tomada en algún instante de tiempo en el que no haya objetos en movimiento, o simplemente, puede ser el frame anterior al que se está procesando.
 
-El algoritmo, al tomar un modelo tan sencillo de fondo, es poco robusto y puede ocasionar falsos positivos con cambios de iluminación, sombras u objetos del fondo con ligeros movimientos. 
+El algoritmo, al tomar un modelo del fondo tan sencillo, es poco robusto y puede ocasionar falsos positivos con cambios de iluminación, sombras u objetos del fondo con ligeros movimientos.
+
+Para implementar este algoritmo con OpenCV, se hace uso de la función `Core.absdiff()`.
 
 #### Averaging a background
 Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo la media de los _x_ frames anteriores. De esta forma, se puede lidiar con cambios en el fondo de la imagen dinámicamente. El modelo se calcula de acuerdo a la siguiente fórmula:
@@ -28,7 +30,7 @@ Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo
 
 Donde  p_t es el nuevo valor del píxel, u_{t-1} es la media del fondo en el instante t-1, u_t es la nueva media del fondo y \alpha es el ratio de aprendizaje [ [2] ].
 
-OpenCV provee la función `accumulateWeighted` que implementa por nosotros la fórmula anterior.
+OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por nosotros la fórmula anterior.
  
 #### BackgroundSubtractorMOG
 
