@@ -73,7 +73,7 @@ public class Sample1Java extends Activity {
 if (!OpenCVLoader.initDebug()) {
     Log.e(this.getClass().getSimpleName(), "  OpenCVLoader.initDebug(), not working.");
 } else {
-    Log.d(this.getClass().getSimpleName(), "  OpenCVLoader.initDebug(), working.");
+    Log.i(this.getClass().getSimpleName(), "  OpenCVLoader.initDebug(), working.");
 }
 ```
 
