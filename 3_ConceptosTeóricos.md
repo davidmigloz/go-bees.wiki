@@ -24,7 +24,7 @@ Para implementar este algoritmo con OpenCV, se hace uso de la función `Core.abs
 #### Averaging a background
 Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo la media de los _x_ frames anteriores. De esta forma, se puede lidiar con cambios en el fondo de la imagen dinámicamente. El modelo se calcula de acuerdo a la siguiente fórmula:
 
-![](http://www.sciweavers.org/tex2img.php?eq=u_t%20%3D%20%281-%5Calpha%20%29u_%7Bt-1%7D%2B%5Calpha%5C%20p_t&bc=White&fc=Black&im=jpg&fs=18&ff=arev&edit=0)
+![](http://www.sciweavers.org/tex2img.php?eq=u_t%20%3D%20%281-%5Calpha%20%29u_%7Bt-1%7D%2B%5Calpha%20p_t&bc=White&fc=Black&im=jpg&fs=18&ff=arev&edit=0)
 
 `u_t = (1-\alpha )u_{t-1}+\alpha\ p_t`
 
