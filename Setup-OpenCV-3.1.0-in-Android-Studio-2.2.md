@@ -15,6 +15,8 @@
 
 ## Add Native libraries
 
+> These steps are only for [static initialization](https://github.com/davidmigloz/go-bees/wiki/OpenCV-Initialization), ignore them if you are using async initialization with OpenCV Manager.
+
 1. Now we need to add native JNI libraries in our project. These libraries should be added in `jniLibs` directory. 
 2. Create a new `jniLibs` directory in `app-> src -> main`.
 3. Open the extracted OpenCV SDK directory. Switch to `OpenCV-3.1.0-android-sdk/sdk/native/libs` directory. 
@@ -23,6 +25,8 @@
 6. Add `android.useDeprecatedNdk=true` to `gradle.properties` file.
 
 ## Testing OpenCV
+
+### With async initialization 
 
 ```java
 public class Sample1Java extends Activity {
@@ -60,6 +64,16 @@ public class Sample1Java extends Activity {
         super.onResume();
         OpenCVLoader.initAsync(OpenCVLoader.OPENCV_VERSION_3_1_0, this, mLoaderCallback);
     }
+}
+```
+
+### With static initialization 
+
+```java
+if (!OpenCVLoader.initDebug()) {
+    Log.e(this.getClass().getSimpleName(), "  OpenCVLoader.initDebug(), not working.");
+} else {
+    Log.d(this.getClass().getSimpleName(), "  OpenCVLoader.initDebug(), working.");
 }
 ```
 
