@@ -17,7 +17,7 @@ asdf
 
 ### Substracción del fondo
 
-En un sistema de vigilancia resulta de gran interés el poder extraer los objetos en movimiento. Esto se conoce como extracción del fondo, en inglés _background subtraction_ o _foreground detection_. Entendemos por esto la clasificación de todos los píxeles de un determinado frame bien como fondo, o como primer plano [ [1] ]. En primer plano se engloban a todos los objetos en movimiento, mientras que en el fondo se encuentran todos los objetos estáticos junto con posibles sombras, cambios de iluminación u otros objetos en movimiento que no son de interés, como puede ser la rama de un árbol balanceándose por el viento. Se trata de un paso crítico, ya que algoritmos posteriores (detección y tracking) dependen en gran medida de los resultados de este.
+En un sistema de vigilancia resulta de gran interés el poder extraer los objetos en movimiento. Esto se conoce como extracción del fondo, en inglés _background subtraction_ o _foreground detection_. Entendemos por esto la clasificación de todos los píxeles de un determinado frame bien como fondo, o como primer plano. [ [1] ] En primer plano se engloban a todos los objetos en movimiento, mientras que en el fondo se encuentran todos los objetos estáticos junto con posibles sombras, cambios de iluminación u otros objetos en movimiento que no son de interés, como puede ser la rama de un árbol balanceándose por el viento. Se trata de un paso crítico, ya que algoritmos posteriores (detección y tracking) dependen en gran medida de los resultados de este.
 
 En nuestro proyecto, la toma de imágenes se realiza mediante una cámara estática. Esto facilita en parte la detección del fondo, ya que este se corresponderá con todos los píxeles estáticos. Sin embargo, trabajamos en un entorno al aire libre, tenemos que lidiar también con cambios de iluminación, sombras, u otros objetos móviles que no son de nuestro interés (falsos positivos).
 
@@ -44,7 +44,7 @@ Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo
 
 `u_t = (1-\alpha )u_{t-1}+\alpha\ p_t`
 
-Donde  p_t es el nuevo valor del píxel, u_{t-1} es la media del fondo en el instante t-1, u_t es la nueva media del fondo y \alpha es el ratio de aprendizaje (cómo de rápido olvida los frames anteriores) [ [2] ].
+Donde  p_t es el nuevo valor del píxel, u_{t-1} es la media del fondo en el instante t-1, u_t es la nueva media del fondo y \alpha es el ratio de aprendizaje (cómo de rápido olvida los frames anteriores). [ [2] ]
 
 OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por nosotros la fórmula anterior. Haciendo uso de esta función y de la utilizada en la sección anterior podemos implementar este algoritmo.
  
@@ -52,7 +52,7 @@ OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por noso
 
 `BackgroundSubtractorMOG2` es una mejora del algoritmo `BackgroundSubtractorMOG`. En la versión original de OpenCV se encuentran implementados ambos, sin embargo, en los wrappers para Android solo disponemos de la revisión.
 
-`BackgroundSubtractorMOG` está basado en el modelo Gaussian Mixture (GMM). Se trata de un modelo compuesto por la suma de varias distribuciones Gausianas que, correctamente elegidas, permiten modelar cualquier distribución [ [5] ]. El algoritmo de substracción del fondo fue propuesto en el artículo [ [6] ] y modela cada píxel del fondo como la mezcla de _K_ distribuciones Gausianas. Los pesos de la mezcla representan las proporciones de tiempo que el color de ese píxel se ha mantenido en la escena. Siendo los colores de fondo más probables los que más permanecen y son más estáticos [ [2] ].
+`BackgroundSubtractorMOG` está basado en el modelo Gaussian Mixture (GMM). Se trata de un modelo compuesto por la suma de varias distribuciones Gausianas que, correctamente elegidas, permiten modelar cualquier distribución. [ [5] ] El algoritmo de substracción del fondo fue propuesto en el artículo [ [6] ] y modela cada píxel del fondo como la mezcla de _K_ distribuciones Gausianas. Los pesos de la mezcla representan las proporciones de tiempo que el color de ese píxel se ha mantenido en la escena. Siendo los colores de fondo más probables los que más permanecen y son más estáticos. [ [2] ]
 
 `BackgroundSubtractorMOG2` se basa en los mismos principios que su antecesor pero implementa una mejora sustancial. Es el propio algoritmo el que selecciona el número adecuado de distribuciones Gausianas necesarias para modelar cada píxel. De esta manera, se mejora notablemente la adaptabilidad a variaciones de la escena. Fue propuesto en los artículos [ [7] ] y [ [8] ].
 
@@ -73,9 +73,9 @@ La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorKNN(
 #### Otros algoritmos
 La implementación original de OpenCV implementa otros dos algoritmos más que no están disponibles a través de los wrappers de Android. 
 
-- `BackgroundSubtractorGMG` es un algoritmo que combina una estimación estadística del fondo de la imagen junto con una segmentación Bayesiana píxel a píxel [ [2] ].
+- `BackgroundSubtractorGMG` es un algoritmo que combina una estimación estadística del fondo de la imagen junto con una segmentación Bayesiana píxel a píxel. [ [2] ]
 
-- `BackgroundSubtractorFGD` está disponible en la versión para CUDA. Utiliza la regla de decisión de Bayes para clasificar los elementos del fondo y los del primer plano atendiendo a sus vectores de características [ [9] ]. 
+- `BackgroundSubtractorFGD` está disponible en la versión para CUDA. Utiliza la regla de decisión de Bayes para clasificar los elementos del fondo y los del primer plano atendiendo a sus vectores de características. [ [9] ] 
 
 
 
