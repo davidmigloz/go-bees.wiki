@@ -70,7 +70,7 @@ La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorKNN(
 -_dist2Threshold_: umbral de la distancia al cuadrado entre el píxel y la muestra para decidir si un píxel está cerca de esa muestra.
 -_detectShadows_: con un valor verdadero (True) detecta las sombras (aumenta considerablemente el tiempo de procesado).
 
-#### Otros
+#### Otros algoritmos
 La implementación original de OpenCV implementa otros dos algoritmos más que no están disponibles a través de los wrappers de Android. 
 
 - `BackgroundSubtractorGMG` es un algoritmo que combina una estimación estadística del fondo de la imagen junto con una segmentación Bayesiana píxel a píxel [ [2] ].
