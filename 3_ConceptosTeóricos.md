@@ -73,9 +73,9 @@ La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorKNN(
 #### Otros
 La implementación original de OpenCV implementa otros dos algoritmos más que no están disponibles a través de los wrappers de Android. 
 
-`BackgroundSubtractorGMG` es un algoritmo que combina una estimación estadística del fondo de la imagen junto con una segmentación Bayesiana píxel a píxel [ [2] ].
+- `BackgroundSubtractorGMG` es un algoritmo que combina una estimación estadística del fondo de la imagen junto con una segmentación Bayesiana píxel a píxel [ [2] ].
 
-`BackgroundSubtractorFGD` está disponible en la versión para CUDA. Utiliza la regla de decisión de Bayes para clasificar los elementos del fondo y los del primer plano atendiendo a sus vectores de características [ [9] ]. 
+- `BackgroundSubtractorFGD` está disponible en la versión para CUDA. Utiliza la regla de decisión de Bayes para clasificar los elementos del fondo y los del primer plano atendiendo a sus vectores de características [ [9] ]. 
 
 
 
