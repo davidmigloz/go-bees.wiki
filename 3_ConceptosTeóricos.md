@@ -50,10 +50,17 @@ OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por noso
  
 #### BackgroundSubtractorMOG2
 
-`BackgroundSubtractorMOG2` es una revisión del algoritmo `BackgroundSubtractorMOG. En la versión original de OpenCV se encuentran implementados ambos, sin embargo, en los wrappers para Android solo disponemos de la revisión.
+`BackgroundSubtractorMOG2` es una mejora del algoritmo `BackgroundSubtractorMOG`. En la versión original de OpenCV se encuentran implementados ambos, sin embargo, en los wrappers para Android solo disponemos de la revisión.
 
 `BackgroundSubtractorMOG` está basado en el modelo Gaussian Mixture (GMM). Se trata de un modelo compuesto por la suma de varias distribuciones Gausianas que, correctamente elegidas, permiten modelar cualquier distribución [ [5] ]. El algoritmo de substracción del fondo fue propuesto en el artículo [ [6] ] y modela cada píxel del fondo como la mezcla de _K_ distribuciones Gausianas. Los pesos de la mezcla representan las proporciones de tiempo que el color de ese píxel se ha mantenido en la escena. Siendo los colores de fondo más probables los que más permanecen y son más estáticos [ [2] ].
 
+`BackgroundSubtractorMOG2` se basa en los mismos principios que su antecesor pero implementa una mejora sustancial. Es el propio algoritmo el que selecciona el número adecuado de distribuciones Gausianas necesarias para modelar cada píxel. De esta manera, se mejora notablemente la adaptabilidad a variaciones de la escena. Fue propuesto en los artículos [ [7] ] y [ [8] ].
+
+La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorMOG2()`. Posee tres parámetros configurables:
+
+- _history_: tamaño del histórico.
+- _varThreshold_: umbral de la distancia de Mahalanobis al cuadrado entre el píxel y el modelo para decidir si un píxel está bien descrito por el fondo.
+- _detectShadows_: con un valor verdadero (True) detecta las sombras (aumenta considerablemente el tiempo de procesado).
 
 
 
@@ -70,4 +77,6 @@ OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por noso
 [3]: https://www.packtpub.com/application-development/opencv-30-computer-vision-java
 [4]: http://programarfacil.com/blog/vision-artificial/deteccion-de-movimiento-con-opencv-python/?05-10-2016
 [5]: https://www.coursera.org/learn/robotics-learning/lecture/XG0WD/1-4-1-gaussian-mixture-model-gmm/?05-10-2016
-[6]: http://www.ee.surrey.ac.uk/CVSSP/Publications/papers/KaewTraKulPong-AVBS01.pdf/?05-10-2016
+[6]: http://www.ee.surrey.ac.uk/CVSSP/Publications/papers/KaewTraKulPong-AVBS01.pdf?05-10-2016
+[7]: http://www.zoranz.net/Publications/zivkovic2004ICPR.pdf?05-10-2016
+[8]: http://www.zoranz.net/Publications/zivkovicPRL2006.pdf?05-10-2016
