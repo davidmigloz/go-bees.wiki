@@ -22,15 +22,15 @@ El algoritmo, al tomar un modelo del fondo tan sencillo, es poco robusto y puede
 Para implementar este algoritmo con OpenCV, se hace uso de la función `Core.absdiff()`.
 
 #### Averaging a background
-Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo la media de los _x_ frames anteriores. De esta forma, se puede lidiar con cambios en el fondo de la imagen dinámicamente. El modelo se calcula de acuerdo a la siguiente fórmula:
+Una mejora interesante del algoritmo anterior supone tomar como modelo del fondo un acumulado de los frames anteriores de acuerdo a un ratio de aprendizaje. De esta forma, se puede lidiar con cambios en el fondo de la imagen dinámicamente. El modelo se calcula de acuerdo a la siguiente fórmula:
 
-![](http://www.sciweavers.org/tex2img.php?eq=u_t%20%3D%20%281-%5Calpha%20%29u_%7Bt-1%7D%2B%5Calpha%20p_t&bc=White&fc=Black&im=jpg&fs=18&ff=arev&edit=0)
+![](https://latex.codecogs.com/gif.latex?%5CLARGE%20u_t%20%3D%20%281-%5Calpha%20%29u_%7Bt-1%7D&plus;%5Calpha%5C%20p_t)
 
 `u_t = (1-\alpha )u_{t-1}+\alpha\ p_t`
 
 Donde  p_t es el nuevo valor del píxel, u_{t-1} es la media del fondo en el instante t-1, u_t es la nueva media del fondo y \alpha es el ratio de aprendizaje (cómo de rápido olvida los frames anteriores) [ [2] ].
 
-OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por nosotros la fórmula anterior.
+OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por nosotros la fórmula anterior. Haciendo uso de esta función y de la utilizada en la sección anterior podemos implementar este algoritmo.
  
 #### BackgroundSubtractorMOG
 
