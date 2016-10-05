@@ -4,7 +4,7 @@
 
 ## Visión artificial
 
-1º ### Preprocesado
+### 1º Preprocesado
 
 Antes de aplicar los substracción del fondo, es recomendable realizar un preprocesado de los fotogramas para facilitar el procesado, minimizar el ruido y optimizar los resultados. En primer lugar, se convertirán los fotogramas a escala de grises. Y en segundo lugar, aplicaremos un desenfoque gausiano para minimizar el ruido provocado por la propia cámara y por la iluminación.
 
