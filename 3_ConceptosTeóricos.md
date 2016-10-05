@@ -4,7 +4,7 @@
 
 ## Visión artificial
 
-### Preprocesado
+1º ### Preprocesado
 
 Antes de aplicar los substracción del fondo, es recomendable realizar un preprocesado de los fotogramas para facilitar el procesado, minimizar el ruido y optimizar los resultados. En primer lugar, se convertirán los fotogramas a escala de grises. Y en segundo lugar, aplicaremos un desenfoque gausiano para minimizar el ruido provocado por la propia cámara y por la iluminación.
 
@@ -15,7 +15,7 @@ asdf
 asdf
 
 
-### Substracción del fondo
+### 2º Substracción del fondo
 
 En un sistema de vigilancia resulta de gran interés el poder extraer los objetos en movimiento. Esto se conoce como extracción del fondo, en inglés _background subtraction_ o _foreground detection_. Entendemos por esto la clasificación de todos los píxeles de un determinado frame bien como fondo, o como primer plano. [ [1] ] En primer plano se engloban a todos los objetos en movimiento, mientras que en el fondo se encuentran todos los objetos estáticos junto con posibles sombras, cambios de iluminación u otros objetos en movimiento que no son de interés, como puede ser la rama de un árbol balanceándose por el viento. Se trata de un paso crítico, ya que algoritmos posteriores (detección y tracking) dependen en gran medida de los resultados de este.
 
@@ -77,7 +77,8 @@ La implementación original de OpenCV implementa otros dos algoritmos más que n
 
 - `BackgroundSubtractorFGD` está disponible en la versión para CUDA. Utiliza la regla de decisión de Bayes para clasificar los elementos del fondo y los del primer plano atendiendo a sus vectores de características. [ [9] ] 
 
-
+### 3º Thresholding
+asdf
 
 
 
