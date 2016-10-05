@@ -62,6 +62,21 @@ La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorMOG2
 - _varThreshold_: umbral de la distancia de Mahalanobis al cuadrado entre el píxel y el modelo para decidir si un píxel está bien descrito por el fondo.
 - _detectShadows_: con un valor verdadero (True) detecta las sombras (aumenta considerablemente el tiempo de procesado).
 
+#### BackgroundSubtractorKNN
+Se trata de un método que se basa en el algoritmo de clasificación supervisada K nearest neighbors (k-nn). El algoritmo fue propuesto en el artículo [ [8] ]. Y de acuerdo con sus conclusiones, es muy eficiente cuando el número de píxeles que se corresponden con el primer plano es bajo.
+
+La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorKNN()`. Posee tres parámetros configurables:
+-_history_: tamaño del histórico.
+-_dist2Threshold_: umbral de la distancia al cuadrado entre el píxel y la muestra para decidir si un píxel está cerca de esa muestra.
+-_detectShadows_: con un valor verdadero (True) detecta las sombras (aumenta considerablemente el tiempo de procesado).
+
+#### Otros
+La implementación original de OpenCV implementa otros dos algoritmos más que no están disponibles a través de los wrappers de Android. 
+
+`BackgroundSubtractorGMG` es un algoritmo que combina una estimación estadística del fondo de la imagen junto con una segmentación Bayesiana píxel a píxel [ [2] ].
+
+`BackgroundSubtractorFGD` está disponible en la versión para CUDA. Utiliza la regla de decisión de Bayes para clasificar los elementos del fondo y los del primer plano atendiendo a sus vectores de características [ [9] ]. 
+
 
 
 
@@ -80,3 +95,4 @@ La función de OpenCV que lo implementa es `Video.createBackgroundSubtractorMOG2
 [6]: http://www.ee.surrey.ac.uk/CVSSP/Publications/papers/KaewTraKulPong-AVBS01.pdf?05-10-2016
 [7]: http://www.zoranz.net/Publications/zivkovic2004ICPR.pdf?05-10-2016
 [8]: http://www.zoranz.net/Publications/zivkovicPRL2006.pdf?05-10-2016
+[9]: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.62.8313&rep=rep1&type=pdf&05-10-2016
