@@ -15,7 +15,7 @@ asdf
 asdf
 
 
-### Background Subtraction
+### Substracción del fondo
 
 En un sistema de vigilancia resulta de gran interés el poder extraer los objetos en movimiento. Esto se conoce como extracción del fondo, en inglés _background subtraction_ o _foreground detection_. Entendemos por esto la clasificación de todos los píxeles de un determinado frame bien como fondo, o como primer plano [ [1] ]. En primer plano se engloban a todos los objetos en movimiento, mientras que en el fondo se encuentran todos los objetos estáticos junto con posibles sombras, cambios de iluminación u otros objetos en movimiento que no son de interés, como puede ser la rama de un árbol balanceándose por el viento. Se trata de un paso crítico, ya que algoritmos posteriores (detección y tracking) dependen en gran medida de los resultados de este.
 
@@ -52,7 +52,7 @@ OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por noso
 
 `BackgroundSubtractorMOG2` es una revisión del algoritmo `BackgroundSubtractorMOG. En la versión original de OpenCV se encuentran implementados ambos, sin embargo, en los wrappers para Android solo disponemos de la revisión.
 
-`BackgroundSubtractorMOG` fue propuesto en [ [2] ]
+`BackgroundSubtractorMOG` está basado en el modelo Gaussian Mixture (GMM). Se trata de un modelo compuesto por la suma de varias distribuciones Gausianas que, correctamente elegidas, permiten modelar cualquier distribución [ [5] ]. El algoritmo de substracción del fondo fue propuesto en el artículo [ [6] ] y modela cada píxel del fondo como la mezcla de _K_ distribuciones Gausianas. Los pesos de la mezcla representan las proporciones de tiempo que el color de ese píxel se ha mantenido en la escena. Siendo los colores de fondo más probables los que más permanecen y son más estáticos [ [2] ].
 
 
 
@@ -69,3 +69,5 @@ OpenCV provee la función `Imgproc.accumulateWeighted()` que implementa por noso
 [2]: http://docs.opencv.org/master/db/d5c/tutorial_py_bg_subtraction.html?23-10-2016
 [3]: https://www.packtpub.com/application-development/opencv-30-computer-vision-java
 [4]: http://programarfacil.com/blog/vision-artificial/deteccion-de-movimiento-con-opencv-python/?05-10-2016
+[5]: https://www.coursera.org/learn/robotics-learning/lecture/XG0WD/1-4-1-gaussian-mixture-model-gmm/?05-10-2016
+[6]: http://www.ee.surrey.ac.uk/CVSSP/Publications/papers/KaewTraKulPong-AVBS01.pdf/?05-10-2016
