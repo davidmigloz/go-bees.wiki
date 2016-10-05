@@ -21,7 +21,7 @@ En un sistema de vigilancia resulta de gran interés el poder extraer los objeto
 
 En nuestro proyecto, la toma de imágenes se realiza mediante una cámara estática. Esto facilita en parte la detección del fondo, ya que este se corresponderá con todos los píxeles estáticos. Sin embargo, trabajamos en un entorno al aire libre, tenemos que lidiar también con cambios de iluminación, sombras, u otros objetos móviles que no son de nuestro interés (falsos positivos).
 
-Con OpenCV para Android podemos implementar varios algoritmos de extracción del fondo.
+Con OpenCV para Android podemos implementar varios algoritmos básicos de extracción del fondo que comentaremos a continuación. Además, nos proporciona la implementación de dos algoritmos más sofisticados: `BackgroundSubtractorMOG` y `BackgroundSubtractorKNN`.
 
 #### Substracción con imagen de referencia
 Se parte de una imagen de referencia del fondo, en la que no haya ningún objeto en movimiento. A partir de esta, se obtienen los elementos en movimiento substrayendo a cada fotograma la imagen tomada como referencia.
