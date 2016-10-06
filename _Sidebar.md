@@ -9,6 +9,15 @@
 
 -------
 
+### Anexos
+- [A_PlanProyecto](https://github.com/davidmigloz/go-bees/wiki/A_PlanProyecto)
+- [B_Requisitos](https://github.com/davidmigloz/go-bees/wiki/B_Requisitos)
+- [C_Diseno](https://github.com/davidmigloz/go-bees/wiki/C_Diseno)
+- [D_Manual_programador](https://github.com/davidmigloz/go-bees/wiki/D_Manual_programador)
+- [E_Manual_usuario](https://github.com/davidmigloz/go-bees/wiki/E_Manual_usuario)
+
+-------
+
 ### Proyecto
 - [App specs](https://github.com/davidmigloz/go-bees/wiki/App-specs)
 - [Video Dataset](https://github.com/davidmigloz/go-bees/wiki/Video-Dataset)
