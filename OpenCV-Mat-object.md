@@ -61,3 +61,6 @@ public void threshold(Mat image) {
     image.put(0, 0, buffer);
 }
 ```
+
+## References
+- [OpenCV 3.0 Computer Vision with Java](https://www.packtpub.com/application-development/opencv-30-computer-vision-java)
