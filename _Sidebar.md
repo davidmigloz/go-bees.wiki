@@ -21,3 +21,4 @@
 - [OpenCV Initialization](https://github.com/davidmigloz/go-bees/wiki/OpenCV-Initialization)
 - [Accessing OpenCV functions](https://github.com/davidmigloz/go-bees/wiki/Accessing-OpenCV-functions)
 - [Migrating from OpenCV 2.x to 3.x](https://github.com/davidmigloz/go-bees/wiki/Migrating-from-OpenCV-2.x-to-3.x)
+- [OpenCV types](https://github.com/davidmigloz/go-bees/wiki/OpenCV-types)
