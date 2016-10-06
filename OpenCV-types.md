@@ -33,3 +33,6 @@ A colored image represented by 32-bit ﬂoating point numbers:
 ```java
 Mat image3 = new Mat(480,640,CvType.CV_32FC3);
 ``` 
+
+## References
+- [OpenCV 3.0 Computer Vision with Java](https://www.packtpub.com/application-development/opencv-30-computer-vision-java)
