@@ -29,5 +29,5 @@ Mat image2 = new Mat(480,640,CvType.CV_8UC1);
 
 A colored image represented by 32-bit ﬂoating point numbers:
 ```java
-Mat image3 = new Mat(480,640,CvType.CV_32FC3);
+Mat image3 = new Mat(new Size(640,480),CvType.CV_32FC3);
 ``` 
