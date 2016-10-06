@@ -19,7 +19,7 @@ Intensity ranges according to each bit depth and data type:
 
 If the number of channels is omitted, it evaluates to 1.
 
-Java does not have any unsigned byte data type. The safe procedure is to cast it to an integer and use the And  operator (&) with 0xff. Example: `int unsignedValue = myUnsignedByte & 0xff;`. Now, unsignedValue can be checked in the range of 0 to 255.
+Java does not have any unsigned byte data type. The safe procedure is to cast it to an integer and use the And  operator (&) with 0xff. Example: `int unsignedValue = myUnsignedByte & 0xff;`. Now, `unsignedValue` can be checked in the range of 0 to 255.
 
 ## Examples
 
