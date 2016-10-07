@@ -6,6 +6,7 @@
 
 ### Librerías
 - [OpenCV 3.1.0](http://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.1.0/OpenCV-3.1.0-android-sdk.zip/download) (OpenCV4Android)
+- [jacoco-android-gradle-plugin](https://github.com/arturdm/jacoco-android-gradle-plugin) (task for JaCoCo unit test coverage reports)
 
 #### Opcionales 
 - [Butter Knife](https://github.com/JakeWharton/butterknife) (field and method binding)
