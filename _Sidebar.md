@@ -12,3 +12,4 @@
 - [Migrating from OpenCV 2.x to 3.x](https://github.com/davidmigloz/go-bees/wiki/Migrating-from-OpenCV-2.x-to-3.x)
 - [OpenCV types](https://github.com/davidmigloz/go-bees/wiki/OpenCV-types)
 - [OpenCV Mat object](https://github.com/davidmigloz/go-bees/wiki/OpenCV-Mat-object)
+- [Loading img from resources in OpenCV](https://github.com/davidmigloz/go-bees/wiki/Loading-img-from-resources-in-OpenCV)
