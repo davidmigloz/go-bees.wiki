@@ -27,7 +27,11 @@ You can add a flags as third parameter to open the image in a particular way:
 - `Imgcodecs.CV_LOAD_IMAGE_COLOR`
 - `Imgcodecs.CV_LOAD_IMAGE_GRAYSCALE`
 
-For example: `Utils.loadResource(this, R.drawable.see, Imgcodecs.CV_LOAD_IMAGE_GRAYSCALE);`
+For example: 
+
+```java
+Utils.loadResource(this, R.drawable.see, Imgcodecs.CV_LOAD_IMAGE_GRAYSCALE);
+```
 
 If you then want to show the image in an ImageView, you can do:
 
