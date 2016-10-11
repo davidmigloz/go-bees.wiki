@@ -2,21 +2,21 @@
 ![Frontal](https://cloud.githubusercontent.com/assets/6546265/18811793/b19f1f1c-82bd-11e6-9776-82df97321fff.jpg)
 
 #### 2016_09_24
-- [12:07](https://youtu.be/lm98yK7CiXM) (10'50" | 2160p@30fps): sol y sombra.
-- [12:45](https://youtu.be/pzKX03yaqfM) (3'10" | 2160p@30fps): aparezco en el fondo en el min 2:10.
-- [13:05](https://youtu.be/bNsujk1el5g) (10'50" | 2160p@30fps): hierbas moviéndose con el viento.
-- [14:00](https://youtu.be/B8kjdjrwFag) (12'00" | 1080p@50fps): no sombras, actividad alta.
-- [19:09](https://youtu.be/__e0m3GtYTU) (5'20" | 2160p@30fps): no sombras, actividad media.
+- #F01: [12:07](https://youtu.be/lm98yK7CiXM) (10'50" | 2160p@30fps): sol y sombra.
+- #F02: [12:45](https://youtu.be/pzKX03yaqfM) (3'10" | 2160p@30fps): aparezco en el fondo en el min 2:10.
+- #F03: [13:05](https://youtu.be/bNsujk1el5g) (10'50" | 2160p@30fps): hierbas moviéndose con el viento.
+- #F04: [14:00](https://youtu.be/B8kjdjrwFag) (12'00" | 1080p@50fps): no sombras, actividad alta.
+- #F06: [19:09](https://youtu.be/__e0m3GtYTU) (5'20" | 2160p@30fps): no sombras, actividad media.
 
 ## Cenital
 ![Cenital](https://cloud.githubusercontent.com/assets/6546265/18811794/b27307d2-82bd-11e6-8e82-3cd0ce318aa8.jpg)
 
 #### 2016_09_24
-- [13:40](https://youtu.be/cuzYSFXSuQQ) (12'50" | 2160p@30fps): problemas con autofocus.
-- [14:13](https://youtu.be/vTz4pmFSMfY) (7" | 2160p@30fps): prueba enfoque fijo a infinito.
-- [14:14](https://youtu.be/8nz6U_xhy9U) (7" | 2160p@30fps): prueba enfoque con autofocus.
-- [14:15](https://youtu.be/lHuUCSCCcp4) (11'30" | 2160p@30fps): sombras de árboles moviéndose, enfoque infinito.
-- [17:45](https://youtu.be/YjGX4mC7pO4) (12'57" | 2160p@30fps): alta actividad / solapamiento.
-- [18:11](https://youtu.be/0yLVQQ-RJbk) (12'50" | 2160p@30fps): no sombras, actividad media.
-- [18:45](https://youtu.be/bJMrBf6YVgQ) (50" | 2160p@30fps): no sombras, actividad baja.
-- [19:00](https://youtu.be/Q-BMXI4-ab8) (6'50" | 2160p@30fps): no sombras, actividad baja.
+- #C01: [13:40](https://youtu.be/cuzYSFXSuQQ) (12'50" | 2160p@30fps): problemas con autofocus.
+- #C02: [14:13](https://youtu.be/vTz4pmFSMfY) (7" | 2160p@30fps): prueba enfoque fijo a infinito.
+- #C03: [14:14](https://youtu.be/8nz6U_xhy9U) (7" | 2160p@30fps): prueba enfoque con autofocus.
+- #C04: [14:15](https://youtu.be/lHuUCSCCcp4) (11'30" | 2160p@30fps): sombras de árboles moviéndose, enfoque infinito.
+- #C05: [17:45](https://youtu.be/YjGX4mC7pO4) (12'57" | 2160p@30fps): alta actividad / solapamiento.
+- #C06: [18:11](https://youtu.be/0yLVQQ-RJbk) (12'50" | 2160p@30fps): no sombras, actividad media.
+- #C07: [18:45](https://youtu.be/bJMrBf6YVgQ) (50" | 2160p@30fps): no sombras, actividad baja.
+- #C08: [19:00](https://youtu.be/Q-BMXI4-ab8) (6'50" | 2160p@30fps): no sombras, actividad baja.
