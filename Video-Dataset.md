@@ -6,7 +6,7 @@
 - #F02: [12:45](https://youtu.be/pzKX03yaqfM) (3'10" | 2160p@30fps): aparezco en el fondo en el min 2:10.
 - #F03: [13:05](https://youtu.be/bNsujk1el5g) (10'50" | 2160p@30fps): hierbas moviéndose con el viento.
 - #F04: [14:00](https://youtu.be/B8kjdjrwFag) (12'00" | 1080p@50fps): no sombras, actividad alta.
-- #F06: [19:09](https://youtu.be/__e0m3GtYTU) (5'20" | 2160p@30fps): no sombras, actividad media.
+- #F05: [19:09](https://youtu.be/__e0m3GtYTU) (5'20" | 2160p@30fps): no sombras, actividad media.
 
 ## Cenital
 ![Cenital](https://cloud.githubusercontent.com/assets/6546265/18811794/b27307d2-82bd-11e6-8e82-3cd0ce318aa8.jpg)
