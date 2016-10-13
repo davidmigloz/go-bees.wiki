@@ -13,3 +13,4 @@
 - [OpenCV types](https://github.com/davidmigloz/go-bees/wiki/OpenCV-types)
 - [OpenCV Mat object](https://github.com/davidmigloz/go-bees/wiki/OpenCV-Mat-object)
 - [Loading img from resources in OpenCV](https://github.com/davidmigloz/go-bees/wiki/Loading-img-from-resources-in-OpenCV)
+- [Building OpenCV4Android from source code](https://github.com/davidmigloz/go-bees/wiki/Building-OpenCV4Android-from-source-code)
