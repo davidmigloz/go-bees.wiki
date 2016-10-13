@@ -1,6 +1,3 @@
-Building the Chilitags library for Android
-==========================================
-
 It was tested with the following setup(s):
  
 - android-ndk-r9c
