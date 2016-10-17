@@ -17,3 +17,4 @@
 ## MVP
 - [Introduction to Model View Presenter on Android](https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android)
 - [Model View Presenter en Android](https://erikcaffrey.github.io/2015/11/03/mvp/)
+- [Apply MVP and Clean architecture](https://github.com/rallat/EffectiveAndroid)
