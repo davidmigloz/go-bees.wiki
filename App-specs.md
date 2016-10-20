@@ -9,7 +9,7 @@
 - [jacoco-android-gradle-plugin](https://github.com/arturdm/jacoco-android-gradle-plugin) (task for JaCoCo unit test coverage reports)
 
 #### Opcionales 
-- [Butter Knife](https://github.com/JakeWharton/butterknife) (field and method binding)
+- [Data Binding](https://developer.android.com/topic/libraries/data-binding/) (data binding)
 - [Dagger 2](http://google.github.io/dagger/) (dependency injection)
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) (chart view / graph view)
 - [Realm](https://realm.io/) (database)
