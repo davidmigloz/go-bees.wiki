@@ -21,7 +21,7 @@
 - #C07: [18:45](https://youtu.be/bJMrBf6YVgQ) (50" | 2160p@30fps): no sombras, actividad baja.
 - #C08: [19:00](https://youtu.be/Q-BMXI4-ab8) (6'50" | 2160p@30fps): no sombras, actividad baja.
 - #C09:
-- #C10:
+- #C10: [14:01](https://youtu.be/VORp4dxi9dw) (14'52" | 720p@30fps)
 - #C11: [14:35](https://youtu.be/6a5Jw-zd1AQ) (14'58" | 720p@30fps)
 - #C12: [14:57](https://youtu.be/4q6bUroL6Ck) (10'43" | 720p@30fps)
 - #C13: [15:10](https://youtu.be/jxLc2RGMxSw) (11'46" | 720p@30fps)
