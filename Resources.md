@@ -19,3 +19,14 @@
 - [Introduction to Model View Presenter on Android](https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android)
 - [Model View Presenter en Android](https://erikcaffrey.github.io/2015/11/03/mvp/)
 - [Apply MVP and Clean architecture](https://github.com/rallat/EffectiveAndroid)
+
+## Comentarios defensas
+
+- Meter experimentos en el cd (cosas que he probado, ej empecé a trastear con matlab y cambié a opencv).
+- En la memoria poner horas reales que ha llevado no sólo el análisis económico.
+- Los objetivos de la asignatura no son objetivos del proyecto (no poner).
+- El póster a simple vista tiene que decir de que va la aplicación.
+- Para desplegar app web no utilizar máquinas virtuales. heroku.
+- Incluir un glosario en la memoria con palabras técnicas.
+- Empezar a hacer la memoria desde el primer sprint.
+- Si es algún proceso automático medir el tiempo de procesado.
