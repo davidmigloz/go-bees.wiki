@@ -20,3 +20,12 @@
 - #C06: [18:11](https://youtu.be/0yLVQQ-RJbk) (12'50" | 2160p@30fps): no sombras, actividad media.
 - #C07: [18:45](https://youtu.be/bJMrBf6YVgQ) (50" | 2160p@30fps): no sombras, actividad baja.
 - #C08: [19:00](https://youtu.be/Q-BMXI4-ab8) (6'50" | 2160p@30fps): no sombras, actividad baja.
+- #C09:
+- #C10:
+- #C11: [14:35](https://youtu.be/6a5Jw-zd1AQ) (14'58" | 720p@30fps)
+- #C12: [14:57](https://youtu.be/4q6bUroL6Ck) (10'43" | 720p@30fps)
+- #C13: [15:10](https://youtu.be/jxLc2RGMxSw) (11'46" | 720p@30fps)
+- #C14: [15:27](https://youtu.be/9pkPCnS2aRY) (14'52" | 720p@30fps)
+- #C15: [15:49](https://youtu.be/LNnxZnewgPw) (12'50" | 720p@30fps)
+- #C16: [16:05](https://youtu.be/JMNBzqCfN5s) (14'58" | 720p@30fps)
+- #C17: [16:26](https://youtu.be/ENocXS3cEP0) (13'18" | 720p@30fps)
