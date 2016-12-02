@@ -20,21 +20,25 @@ El último artículo publicado data del año 2015 por Rahman Tashakkori y Ahmad 
 
 ### HiveTool
 
-Se trata de un proyecto OpenSource que ofrece un conjunto de herramientas para monitorizar distintos parámetros de una colmena. Una de estas herramientas es "Bee Counter"
+Se trata de un proyecto OpenSource que ofrece un conjunto de herramientas para monitorizar distintos parámetros de una colmena. Una de estas herramientas es "Bee Counter", un contador de abejas por visión artificial desarrollado sobre una Raspberry Pi.
 
 - Web del proyecto: hivetool.org
 - Web Bee Counter: http://hivetool.org/w/index.php?title=Bee_Counter
 - Algoritmo: http://hivetool.org/w/index.php?title=Bee_counter_software
 - Más contadores de abjeas: http://hivetool.org/hardware/counters/
+- Github: https://github.com/rcrum003/HiveControl
+- Hardware: Raspberry Pi
+- Hivetool.net: red de colmenas monitorizadas.
 
 
-## Otros
+## Otros proyectos
 
 ### Tracks
 
 Programa escrito en Python para tracking de abejas.
 
 - Web: http://sonic.net/~goddard/home/bees/bees.html
+- Hardware: cámaras específicas / procesamiento en ordenador
 - Resultados: http://sonic.net/~goddard/home/track_feb2015/track_feb2015.html
 
 ### BeeHive
@@ -42,7 +46,7 @@ Programa escrito en Python para tracking de abejas.
 Proyecto para monitorizar las entradas y salidas de abejas mediante una Raspberry Pi.
 
 - Web: https://github.com/guyver2/beehive
-- Localización: Londres 
+- Hardware: Raspberry Pi
 - Más info: https://www.raspberrypi.org/forums/viewtopic.php?t=109316
 
 ###  The Hive Project
@@ -50,4 +54,21 @@ Proyecto para monitorizar las entradas y salidas de abejas mediante una Raspberr
 Proyecto que busca encontrar algún método para predecir el colony collapse de tal forma que el apicultor puede tomar medidas preventivas. Para ello buscan recabar la máxima información posible (temperatura, humedad, presión... y actividad de la colmena mediante visión artificial).
 
 - Web: http://hive.honeybeegardens.net/
+- Hardware: Raspberry Pi
+- Más info: http://www.instructables.com/id/The-Electric-Hive/
 
+### Honey Bee Counter
+
+Contador de abejas mediante puerta de IR gestionada con un Arduino.
+
+- Web: http://www.instructables.com/id/Honey-Bee-Counter/
+- Hardware: Arduino
+
+Más info: 
+
+- http://gizmodo.com/5945925/digital-beehive-counter-accurately-tracks-your-colonys-collapse
+- http://fabacademy.org/archives/2013/students/rees.john/final-project/
+
+## Artículos en blogs:
+
+- [Tracking bees using local features](http://www.jacksimpson.co/2014/04/18/identify-bees-sift-features/)
