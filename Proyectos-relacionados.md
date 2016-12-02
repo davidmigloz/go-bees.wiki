@@ -18,6 +18,11 @@ El último artículo publicado data del año 2015 por Rahman Tashakkori y Ahmad 
 
 ### EyesOnHives
 
+EyesOnHives es el principal competidor del proyecto. Se trata de un producto comercial cuyo fin es la monitorización del estado de salud de las colmenas mediante su actividad de vuelo. Integra un hardware específico que se encarga de la captación de imágenes y una plataforma en la nube que se encarga de procesarlas y permitir el acceso a los datos.
+
+- Web del proyecto: http://www.keltronixinc.com
+- Hardware: Raspberry Pi
+
 ### HiveTool
 
 Se trata de un proyecto OpenSource que ofrece un conjunto de herramientas para monitorizar distintos parámetros de una colmena. Una de estas herramientas es "Bee Counter", un contador de abejas por visión artificial desarrollado sobre una Raspberry Pi.
