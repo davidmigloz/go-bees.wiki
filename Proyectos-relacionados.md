@@ -14,7 +14,40 @@ En 2013, Guillaume Chiron, Petra Gomez-Krämer y Ménard Michel publicaron un ar
 
 El último artículo publicado data del año 2015 por Rahman Tashakkori y Ahmad Ghadiri. En él, mejoran el método propuesto por Campbell et al. y desarrollan otro que permite estimar el número de abejas que habrá en un instante de tiempo dado.
 
-## Proyectos 
+## Proyectos
+
+### EyesOnHives
+
+### HiveTool
+
+Se trata de un proyecto OpenSource que ofrece un conjunto de herramientas para monitorizar distintos parámetros de una colmena. Una de estas herramientas es "Bee Counter"
+
+- Web del proyecto: hivetool.org
+- Web Bee Counter: http://hivetool.org/w/index.php?title=Bee_Counter
+- Algoritmo: http://hivetool.org/w/index.php?title=Bee_counter_software
+- Más contadores de abjeas: http://hivetool.org/hardware/counters/
 
 
+## Otros
+
+### Tracks
+
+Programa escrito en Python para tracking de abejas.
+
+- Web: http://sonic.net/~goddard/home/bees/bees.html
+- Resultados: http://sonic.net/~goddard/home/track_feb2015/track_feb2015.html
+
+### BeeHive
+
+Proyecto para monitorizar las entradas y salidas de abejas mediante una Raspberry Pi.
+
+- Web: https://github.com/guyver2/beehive
+- Localización: Londres 
+- Más info: https://www.raspberrypi.org/forums/viewtopic.php?t=109316
+
+###  The Hive Project
+
+Proyecto que busca encontrar algún método para predecir el colony collapse de tal forma que el apicultor puede tomar medidas preventivas. Para ello buscan recabar la máxima información posible (temperatura, humedad, presión... y actividad de la colmena mediante visión artificial).
+
+- Web: http://hive.honeybeegardens.net/
 
