@@ -21,6 +21,8 @@ El último artículo publicado data del año 2015 por Rahman Tashakkori y Ahmad 
 EyesOnHives es el principal competidor del proyecto. Se trata de un producto comercial cuyo fin es la monitorización del estado de salud de las colmenas mediante su actividad de vuelo. Integra un hardware específico que se encarga de la captación de imágenes y una plataforma en la nube que se encarga de procesarlas y permitir el acceso a los datos.
 
 - Web del proyecto: http://www.keltronixinc.com
+- [Kickstarter](https://www.kickstarter.com/projects/985910122/eyesonhives-the-health-monitor-for-honey-bees/description)
+- [Media kit](https://drive.google.com/drive/folders/0Bwz12VterQ5ufk52Z0xfdmd1ZTdNT0h1NkdoZm14U3d6S1pfeTJDTXUwcFlxaEZEX2piSUk)
 - Hardware: Raspberry Pi
 
 ### HiveTool
