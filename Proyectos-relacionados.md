@@ -76,6 +76,13 @@ Más info:
 - http://gizmodo.com/5945925/digital-beehive-counter-accurately-tracks-your-colonys-collapse
 - http://fabacademy.org/archives/2013/students/rees.john/final-project/
 
+## Proyectos comerciales de gestión de colmenares:
+
+- [APiS Technology](http://apistech.eu)
+- [Arnia Remote Hive Monitoring](http://www.arnia.co.uk/)
+- [Build the Buzz](http://buildthebuzz.co.uk/)
+- [BroodMinder](http://broodminder.com)
+
 ## Artículos en blogs:
 
 - [Tracking bees using local features](http://www.jacksimpson.co/2014/04/18/identify-bees-sift-features/)
