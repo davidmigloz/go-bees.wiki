@@ -29,3 +29,9 @@
 - #C15: [15:49](https://youtu.be/LNnxZnewgPw) (12'50" | 720p@30fps)
 - #C16: [16:05](https://youtu.be/JMNBzqCfN5s) (14'58" | 720p@30fps)
 - #C17: [16:26](https://youtu.be/ENocXS3cEP0) (13'18" | 720p@30fps)
+
+## License
+
+GoBees video dataset (c) 2016 - 2017 by David Miguel Lozano
+
+This dataset is licensed under a [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license.
