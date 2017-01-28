@@ -82,6 +82,7 @@ Más info:
 - [Arnia Remote Hive Monitoring](http://www.arnia.co.uk/)
 - [Build the Buzz](http://buildthebuzz.co.uk/)
 - [BroodMinder](http://broodminder.com)
+- [BeeCloud](http://beecloud.co/en/)
 
 ## Artículos en blogs:
 
